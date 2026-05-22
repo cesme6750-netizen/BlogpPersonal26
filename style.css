@@ -1,0 +1,42 @@
+/* Selector universal */
+*{
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Fondo general */
+body{
+    background-color: #f5e6ff;
+}
+
+/* Tarjeta principal */
+.card{
+    width: 600px;
+    margin: auto;
+    margin-top: 40px;
+    background-color: white;
+    padding: 20px;
+    border: 3px solid #c084fc;
+    border-radius: 15px;
+}
+
+/* Selector por etiqueta */
+h1{
+    color: #7e22ce;
+}
+
+/* Selector por clase */
+.post{
+    background-color: #f3e8ff;
+    border: 2px solid #a855f7;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* Selector por ID */
+#footer{
+    color: #6b21a8;
+    font-size: 20px;
+    font-weight: bold;
+}
